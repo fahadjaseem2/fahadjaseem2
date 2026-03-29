@@ -1,46 +1,59 @@
-# Hi, I'm Fahad Jaseem 👋
-
-🚀 DevOps Learner | Building in Public | 90 Days of DevOps  
-💻 Passionate about Cloud, Automation, and Infrastructure  
+<h1 align="center">👋 Hi, I'm Fahad Jaseem</h1>
+<h3 align="center">DevOps Engineer | Cloud | CI/CD | Automation</h3>
 
 ---
 
-## 🔧 What I'm Currently Doing
-- 🚀 Completing **90 Days of DevOps Challenge**
-- ⚙️ Working with **Linux, Git, Docker, Kubernetes**
-- 🧠 Learning **CI/CD, GitHub Actions & Infrastructure as Code**
+## 🚀 About Me
+- 🔧 DevOps Engineer focused on **automation, scalability, and reliability**
+- ⚙️ Hands-on experience with **Docker, Kubernetes, and CI/CD pipelines**
+- 🐧 Strong foundation in **Linux and system operations**
+- 📦 Building and managing **containerized applications**
+- 📈 Continuously improving workflows through automation and best practices
+- 💬 Ask me about **DevOps, CI/CD, Docker, Kubernetes, Linux**
 
 ---
 
-## 🛠️ Skills & Tools
-- **OS & Scripting:** Linux, Shell Scripting  
-- **Version Control:** Git, GitHub  
-- **Languages:** Python (Basics)  
-- **DevOps Tools:** Docker, Kubernetes (KIND), GitHub Actions  
-- **Cloud & IaC (Learning):** AWS, Terraform  
+## 🛠️ Tech Stack
+
+### 💻 Languages & Scripting
+<p>
+  <img src="https://skillicons.dev/icons?i=python,bash" />
+</p>
+
+### ☁️ Cloud & DevOps
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,terraform,linux" />
+</p>
+
+### 📊 Monitoring & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github" />
+</p>
 
 ---
 
-## 📂 Featured Projects
-- 🔹 [90 Days of DevOps](https://github.com/fahadjaseem2/90DaysOfDevOps)  
-- 🔹 Shell Scripts (Automation tasks & practice)  
-- 🔹 Python Scripts (Beginner projects)  
-- 🔹 DevOps Notes (Cheat sheets & learning docs)  
+## 📂 Projects
+- 🔹 <a href="https://github.com/fahadjaseem2/90DaysOfDevOps">90 Days of DevOps</a> – Real-world DevOps implementations  
+- 🔹 Shell Scripts – Automation and system-level operations  
+- 🔹 Python Scripts – Utility and automation tools  
+- 🔹 DevOps Notes – Structured documentation and references  
 
 ---
 
-## 📈 What You’ll Find on My GitHub
-- Daily DevOps practice & real hands-on tasks  
-- Kubernetes, Docker & CI/CD experiments  
-- Scripts & automation projects  
-- Notes & learning documentation  
+## 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=fahadjaseem2&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fahadjaseem2&theme=tokyonight" />
+</p>
 
 ---
 
-## 📫 Connect With Me
-- 💼 LinkedIn: https://www.linkedin.com/in/fahad-jaseem-56494a93/
-- 📧 Email: fahadjaseem2@gmail.com
+## 🤝 Connect With Me
+<p align="center">
+  <a href="https://www.linkedin.com/in/fahad-jaseem-56494a93/">LinkedIn</a> •
+  <a href="mailto:fahadjaseem2@gmail.com">fahadjaseem2@gmail.com</a>
+</p>
 
 ---
 
-⭐ *Learning in public. Building consistency. Growing every day.*
+⭐️ *Focused on building scalable systems, automation, and efficient DevOps workflows.*
