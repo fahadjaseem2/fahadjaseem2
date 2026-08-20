@@ -20,7 +20,7 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 4 years of experience across development and deployment automation
+- 🔭 2 years of experience across development and deployment automation
 - ⚙️ Currently building CI/CD pipelines, automating infra, and running workloads on Kubernetes
 - 🌱 Recently getting deeper into observability — Prometheus, Grafana, Loki
 - 🛡️ Big on DevSecOps — Gitleaks, Hadolint, and Semgrep gate every merge I ship
