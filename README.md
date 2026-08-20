@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Fahad 👋</h1>
-<p align="center">DevOps Engineer in progress — Application Developer by title, infrastructure person by habit.</p>
+<p align="center">DevOps Engineer 
 
 <p align="center">
   <a href="https://www.linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
