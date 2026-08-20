@@ -1,67 +1,143 @@
-<h1 align="center">Hi, I'm Fahad 👋</h1>
-<p align="center">DevOps Engineer 
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
-</p>
+```
+┌──────────────────────────────────────────────────┐
+│  ● ● ●   fahad@ops-01: ~                          │
+├──────────────────────────────────────────────────┤
+│                                                    │
+│  $ whoami                                         │
+│  fahad_jaseem                                     │
+│                                                    │
+│  $ cat role.txt                                   │
+│  DevOps Engineer · Cloud Infrastructure · CI/CD   │
+│                                                    │
+│  $ cat location.txt                               │
+│  Gurgaon, Haryana, India                          │
+│                                                    │
+│  $ uptime --experience                            │
+│  4 years — infrastructure, automation, deploys    │
+│                                                    │
+└──────────────────────────────────────────────────┘
+```
 
----
+[![Email](https://img.shields.io/badge/fahadjaseem2%40gmail.com-121B2E?style=for-the-badge&logo=gmail&logoColor=FF8A3D)](mailto:fahadjaseem2@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-121B2E?style=for-the-badge&logo=linkedin&logoColor=3ED598)](https://www.linkedin.com/in/fahad-jaseem-56494a93)
+[![GitHub](https://img.shields.io/badge/fahadjaseem2-121B2E?style=for-the-badge&logo=github&logoColor=E7ECF3)](https://github.com/fahadjaseem2)
 
-### About
+`about` → `stack` → `experience` → `projects` → `contact`
+
+</div>
+
+<br>
+
+## // about
 
 I started out writing application code, but most of the parts of the job I actually enjoyed were on the infra side — setting up CI/CD, fixing a broken deploy at 6pm, writing the shell script that saved everyone twenty minutes on the next release. Somewhere along the way that became the actual goal, not a side effect of the job.
 
-Over the last year I've been building that out properly: Docker and Kubernetes for how things run, Terraform and Ansible for how things get set up, GitHub Actions for how things ship, and a handful of scanning tools (Gitleaks, Hadolint, Semgrep) so nothing ships with an obvious hole in it.
+Over the last year I've been building that out properly: Docker and Kubernetes for how things run, Terraform and Ansible for how things get set up, GitHub Actions for how things ship, and a handful of scanning tools (Gitleaks, Hadolint, Semgrep) so nothing ships with an obvious hole in it. More recently I've been wiring up observability too — Prometheus, Grafana, Loki — so I can see what's actually happening once something is deployed, not just hope it's fine.
 
 Currently looking for **DevOps / Cloud / Platform Engineer** roles.
 
----
+<br>
 
-### What I work with
+## // stack
 
-**Cloud**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+```
+STATUS   COMPONENT              TOOLS
+🟢       cloud                  AWS (EC2, IAM, VPC, S3, Route 53, CloudWatch)
+🟢       containers             Docker, Docker Compose, Kubernetes, kubectl, Kind
+🟢       infra as code          Terraform (modules, remote state), Ansible (playbooks, roles)
+🟢       ci/cd                  GitHub Actions, Jenkins, GitLab CI/CD
+🟢       devsecops              Gitleaks, Hadolint, Semgrep
+🟢       observability          Prometheus, Grafana, Loki, Promtail, Node Exporter, cAdvisor
+🟢       systems                Linux (Ubuntu/CentOS), Bash, Python
+🟢       tooling                Git, GitHub, YAML, JSON
+```
 
-**Containers & Orchestration**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+<br>
 
-**Infra as Code**
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
+## // experience
 
-**CI/CD & Security**
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![Gitleaks](https://img.shields.io/badge/Gitleaks-secret_scanning-1a1a1a?style=flat)
-![Semgrep](https://img.shields.io/badge/Semgrep-static_analysis-1a1a1a?style=flat)
+```
+$ git log --oneline --author="Fahad"
+```
 
-**Languages & Scripting**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+**DevOps Engineer · Fennecfox Solutions LLP** — `Jul 2022 – Present`
+- Built and maintained CI/CD pipelines; owned release management and rollback plans
+- Managed Linux servers (Ubuntu, CentOS) — setup, access, troubleshooting
+- Automated manual deployment steps with Bash, saving time on nearly every release
+- Containerized parts of the app with Docker so test environments actually matched prod
 
-**OS & Version Control**
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+<br>
 
----
+## // projects
 
-### Pinned work
+<table>
+<tr>
+<td width="100%">
 
-**[DevBoard](https://github.com/LondheShubham153/devboard)** — full-stack app (Go / React / PostgreSQL) that I used as a real target to practice production DevOps on: multi-stage Docker builds, Kubernetes deployment with ConfigMaps/Secrets/PVCs, and a GitHub Actions pipeline with Gitleaks + Hadolint gating merges.
+**DevBoard** &nbsp; <sub>🟢 deployed</sub>
+`Go` `React` `PostgreSQL` `Docker` `Kubernetes` `GitHub Actions`
 
-More projects, including AWS + Terraform automation and Ansible server config, are on my portfolio site and in my pinned repos below.
+Full-stack app used as a real target to practice production DevOps on — multi-stage Docker builds, Kubernetes deployment with ConfigMaps/Secrets/PVCs, and a GitHub Actions pipeline with Gitleaks + Hadolint gating every merge.
 
----
+[→ github.com/LondheShubham153/devboard](https://github.com/LondheShubham153/devboard)
 
-### GitHub stats
+</td>
+</tr>
+<tr>
+<td width="100%">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fahadjaseem2&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fahadjaseem2&theme=tokyonight&hide_border=true" height="165" />
-</p>
+**Employee Management App** &nbsp; <sub>🟢 monitored</sub>
+`React` `Spring Boot` `Docker` `Kubernetes` `Prometheus` `Grafana` `Loki`
 
----
+Full-stack employee/department management app, containerized and deployed the same way as DevBoard — with a full observability stack layered on top. Prometheus + Node Exporter + cAdvisor for metrics, Grafana for dashboards, Loki + Promtail for centralized logs, and distributed tracing to follow slow requests across services.
 
-<p align="center"><i>Open to DevOps, Cloud, and Platform Engineer roles — feel free to reach out.</i></p>
+[→ github.com/fahadjaseem2/Employee-Management-Fullstack-App](https://github.com/fahadjaseem2/Employee-Management-Fullstack-App)
+
+</td>
+</tr>
+<tr>
+<td width="100%">
+
+**AWS + Terraform** &nbsp; <sub>🟢 provisioned</sub>
+`Terraform` `AWS` `Remote State`
+
+Provisioned EC2, VPC, S3, and security groups through modular Terraform with remote state — cut environment setup time by ~40%.
+
+</td>
+</tr>
+<tr>
+<td width="100%">
+
+**Ansible Server Automation** &nbsp; <sub>🟢 automated</sub>
+`Ansible` `Playbooks` `Roles`
+
+Playbooks and roles automating server configuration across separate dev and prod inventories.
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## // contact
+
+```
+$ deploy status: live
+```
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/fahadjaseem2%40gmail.com-121B2E?style=for-the-badge&logo=gmail&logoColor=FF8A3D)](mailto:fahadjaseem2@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-121B2E?style=for-the-badge&logo=linkedin&logoColor=3ED598)](https://www.linkedin.com/in/fahad-jaseem-56494a93)
+[![GitHub](https://img.shields.io/badge/fahadjaseem2-121B2E?style=for-the-badge&logo=github&logoColor=E7ECF3)](https://github.com/fahadjaseem2)
+
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api?username=fahadjaseem2&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=FF8A3D&icon_color=3ED598" height="165" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=fahadjaseem2&theme=tokyonight&hide_border=true&background=0B1220&ring=FF8A3D&fire=FF8A3D&currStreakLabel=3ED598" height="165" />
+
+<sub><i>open to DevOps, Cloud, and Platform Engineer roles — feel free to reach out.</i></sub>
+
+</div>
